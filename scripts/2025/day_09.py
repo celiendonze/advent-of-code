@@ -5,7 +5,7 @@ import numpy as np
 from shapely import Polygon
 from tqdm import tqdm
 
-input_path = Path(__file__).parent.parent.parent / "data/2025/day_9.txt"
+input_path = Path(__file__).parent.parent.parent / "data/2025/day_09.txt"
 
 lines = input_path.read_text().splitlines()
 

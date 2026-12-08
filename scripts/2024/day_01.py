@@ -1,6 +1,6 @@
 from pathlib import Path
 
-input_path = Path(__file__).parent.parent / "data/inputs/day_1/input.txt"
+input_path = Path(__file__).parent.parent / "data/inputs/day_01/input.txt"
 
 col1 = []
 col2 = []

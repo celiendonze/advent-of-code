@@ -93,7 +93,7 @@ def run_examples() -> None:
 if __name__ == "__main__":
     run_examples()
 
-    input_path = Path(__file__).parent.parent.parent / "data/2026/day_3.txt"
+    input_path = Path(__file__).parent.parent.parent / "data/2026/day_03.txt"
     with open(input_path) as file:
         grid = parse_grid(file.readlines())
 

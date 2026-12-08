@@ -2,7 +2,7 @@ from pathlib import Path
 
 from tqdm import tqdm
 
-day_7_input = Path("data/inputs/day_7/input.txt").read_text().strip().split("\n")
+day_7_input = Path("data/inputs/day_07/input.txt").read_text().strip().split("\n")
 
 lines = []
 for line in day_7_input:

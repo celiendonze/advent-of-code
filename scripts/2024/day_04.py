@@ -3,7 +3,7 @@ from pathlib import Path
 
 import numpy as np
 
-input_path = Path(__file__).parent.parent / "data/inputs/day_4/input.txt"
+input_path = Path(__file__).parent.parent / "data/inputs/day_04/input.txt"
 
 text = input_path.read_text()
 # text = """

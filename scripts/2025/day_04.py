@@ -2,7 +2,7 @@ from pathlib import Path
 
 import numpy as np
 
-input_path = Path(__file__).parent.parent.parent / "data/2025/day_4.txt"
+input_path = Path(__file__).parent.parent.parent / "data/2025/day_04.txt"
 
 with open(input_path) as file:
     lines = file.readlines()

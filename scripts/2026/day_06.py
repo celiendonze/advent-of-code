@@ -174,7 +174,7 @@ def run_examples() -> None:
 if __name__ == "__main__":
     run_examples()
 
-    input_path = Path(__file__).parent.parent.parent / "data/2026/day_6.txt"
+    input_path = Path(__file__).parent.parent.parent / "data/2026/day_06.txt"
     text = input_path.read_text()
     print(f"Part 1: {solve_part1(text)}")
     p2 = solve_part2(text, {1: (47, 30), 2: (29, 59), 3: (56, 35)}, 2026)

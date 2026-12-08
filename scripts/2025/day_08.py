@@ -5,7 +5,7 @@ from networkx import Graph, connected_components, is_connected
 from scipy.spatial import distance_matrix
 from tqdm import tqdm
 
-input_file = Path(__file__).parent.parent.parent / "data" / "2025" / "day_8.txt"
+input_file = Path(__file__).parent.parent.parent / "data" / "2025" / "day_08.txt"
 
 lamps = np.array(
     [list(map(int, lamp.split(","))) for lamp in input_file.read_text().splitlines()]

@@ -2,7 +2,7 @@ from pathlib import Path
 
 import numpy as np
 
-input_path = Path(__file__).parent.parent / "data/inputs/day_2/input.txt"
+input_path = Path(__file__).parent.parent / "data/inputs/day_02/input.txt"
 
 lines = input_path.read_text().split("\n")
 

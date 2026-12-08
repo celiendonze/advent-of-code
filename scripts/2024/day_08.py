@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 from tqdm import tqdm
 
-day_8_input = Path("data/inputs/day_8/input.txt").read_text().strip().split("\n")
+day_8_input = Path("data/inputs/day_08/input.txt").read_text().strip().split("\n")
 # day_8_input = (
 #     """
 # ......#....#

@@ -2,7 +2,7 @@ from pathlib import Path
 
 from tqdm import tqdm
 
-day_9_input = Path("data/inputs/day_9/input.txt").read_text().strip()
+day_9_input = Path("data/inputs/day_09/input.txt").read_text().strip()
 
 # day_9_input = "2333133121414131402"
 

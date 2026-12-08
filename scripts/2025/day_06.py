@@ -1,7 +1,7 @@
 import re
 from pathlib import Path
 
-input_path = Path(__file__).parent.parent.parent / "data/2025/day_6.txt"
+input_path = Path(__file__).parent.parent.parent / "data/2025/day_06.txt"
 
 with open(input_path) as file:
     lines = file.readlines()

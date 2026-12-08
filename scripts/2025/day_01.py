@@ -1,6 +1,6 @@
 from pathlib import Path
 
-input_path = Path(__file__).parent.parent.parent / "data/2025/day_1.txt"
+input_path = Path(__file__).parent.parent.parent / "data/2025/day_01.txt"
 
 with open(input_path) as file:
     lines = [line.strip() for line in file.readlines()]

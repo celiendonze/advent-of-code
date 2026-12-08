@@ -59,7 +59,7 @@ def run_example() -> None:
 if __name__ == "__main__":
     run_example()
 
-    text = Path(__file__).parent.parent.parent / "data/2026/day_8.txt"
+    text = Path(__file__).parent.parent.parent / "data/2026/day_08.txt"
     lines = text.read_text().splitlines()
     seed = lines[0].split(":", 1)[1].strip()
     start = int(lines[1].split(":", 1)[1].strip())

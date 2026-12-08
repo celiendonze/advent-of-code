@@ -3,7 +3,7 @@ from pathlib import Path
 
 from tqdm import tqdm
 
-input_path = Path(__file__).parent.parent.parent / "data/2025/day_2.txt"
+input_path = Path(__file__).parent.parent.parent / "data/2025/day_02.txt"
 
 with open(input_path) as file:
     line = file.read().strip()

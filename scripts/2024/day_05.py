@@ -4,7 +4,7 @@ from pathlib import Path
 import networkx as nx
 from tqdm.auto import tqdm
 
-day_5_input = Path("data/inputs/day_5/input.txt").read_text().strip().split("\n")
+day_5_input = Path("data/inputs/day_05/input.txt").read_text().strip().split("\n")
 
 rules = defaultdict(list)
 pages = []
