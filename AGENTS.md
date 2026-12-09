@@ -12,6 +12,11 @@ and prints the answers.
 > copy. Do **not** add puzzle statement text to this repository. The `data/` files hold
 > *personal puzzle inputs only* — treat them as private and never paste puzzle prose into
 > code, comments, or docs.
+>
+> **Data files are never committed.** `data/.gitignore` ignores everything under `data/`
+> (`*`), so puzzle inputs stay local and out of version control. When committing a day,
+> stage **only** the solution script (`scripts/<year>/day_NN.py`) — never `git add -f` a
+> `data/` file.
 
 ## Repository layout
 
