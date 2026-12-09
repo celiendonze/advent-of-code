@@ -211,7 +211,7 @@ def run_examples() -> None:
 if __name__ == "__main__":
     run_examples()
 
-    input_path = Path(__file__).parent.parent.parent / "data/2026/day_7.txt"
+    input_path = Path(__file__).parent.parent.parent / "data/2026/day_07.txt"
     with open(input_path) as file:
         instructions = parse_instructions(file.readlines())
 
